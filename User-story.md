@@ -1,4 +1,4 @@
-# Questionnaires Tab in Navigation nab:
+# Questionnaires Tab in Navigation tab:
 A patient needs to press a button called “Questionnaire” on the navigation bar; this button directs the patient user to an extra page. This page includes several questions, their answers combined provide a prediction about being under risk from a certain disease.
 
 # <Disease> Questionnaire button:

@@ -5,8 +5,8 @@
 * Rough frontend implementation of the questionnaire
 
 # Until the 4th of May:
-* > * Basic backend implementation of the questionnaire
-* > * Data reading and use of the calculations (through logistic regression) 
-* > * Refinement of the frontend 
-* > * General presentation of the functionality 
-* > * General tests 
+* Basic backend implementation of the questionnaire
+* Data reading and use of the calculations (through logistic regression) 
+* Refinement of the frontend 
+* General presentation of the functionality 
+* General tests 
